@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101513">
+  <title>Практикум · Симулятор чата</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header><div class="topbar">
+    <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#bbd680"/><path d="M7 14c4-8 12 8 20-2M7 21c4-8 12 8 20-2" fill="none" stroke="#203e2d" stroke-width="2.5" stroke-linecap="round"/></svg>Практикум</div>
+    <span class="local">Локальная сессия</span>
+  </div></header>
+  <main>
+    <section class="heading">
+      <div><h1>Симулятор чата</h1><p>Разберите диалог и оцените ответы помощника.</p></div>
+      <div class="model"><b>Qwen 2.5 · 3B</b><small><span class="dot"></span><span id="status">Проверяем Ollama…</span></small></div>
+    </section>
+    <div class="layout">
+      <aside>
+        <section class="settings panel">
+          <h2>Сценарий</h2>
+          <label for="scenario">Учебный диалог</label><select id="scenario"></select>
+          <button id="newRun">Начать прогон</button><hr>
+          <label for="history">Сохранённые прогоны</label><select id="history"></select>
+        </section>
+        <section class="project panel">
+          <h2>Карточка проекта</h2><strong>@podarkinTG_bot</strong>
+          <p><a href="/bot-instructions.txt" target="_blank" rel="noopener">Инструкция по общению бота</a></p>
+          <hr>
+          <p>Первое вращение бесплатное.</p><p>Для получения выигрыша нужна подписка.</p><p class="muted">Цена, срок и автопродление неизвестны.</p>
+        </section>
+      </aside>
+      <section class="workspace panel">
+        <div class="workspacehead">
+          <div><span class="kicker">Учебный диалог</span><h2 id="title">Выберите сценарий</h2></div>
+          <div class="progress"><span id="counter">0 / 0</span><progress id="steps" value="0" max="1" aria-labelledby="counter"></progress></div>
+        </div>
+        <div id="feed" aria-live="polite"></div>
+        <div class="controls">
+          <button id="composerToggle" aria-controls="composer" aria-expanded="false">＋ Своя реплика</button>
+          <button id="retry" hidden>Повторить запрос</button><button class="primary" id="next">Следующая реплика</button>
+        </div>
+        <div id="composer" hidden>
+          <form id="custom">
+            <div class="row"><label>Автор<input id="author" value="Участник" required maxlength="50"></label><label>Ветка<input id="thread" value="А" required maxlength="50"></label></div>
+            <label>Сообщение<textarea id="message" maxlength="1500" required></textarea></label>
+            <button>Добавить и разобрать</button>
+          </form>
+        </div>
+      </section>
+    </div>
+    <section class="report panel">
+      <div class="stats"><div><h2>Разбор прогона</h2><small>Текущий сценарий</small></div><div id="metrics"></div></div>
+      <div id="errors"></div>
+    </section>
+    <div role="alert" id="notice"></div>
+  </main>
+</body>
+</html>

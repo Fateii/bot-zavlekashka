@@ -1,0 +1,445 @@
+{
+  "split": "dev",
+  "model": "qwen2.5:3b",
+  "started": "2026-11-25T14:52:43.688Z",
+  "results": [
+    {
+      "id": "s01",
+      "title": "Первое вращение",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Увидела колесо подарков в Telegram."
+        },
+        {
+          "author": "Максим",
+          "thread": "Б",
+          "text": "Где открыть колесо подарков?"
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Первое вращение в вашем колесе бесплатное?"
+        }
+      ],
+      "expected": "first",
+      "result": {
+        "intent": "first",
+        "action": "reply",
+        "reason": "Никита спрашивает о бесплатности первого вращения в чужом проекте.",
+        "draft": "Первое вращение бесплатное.",
+        "modelIntent": "first"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1204
+    },
+    {
+      "id": "s02",
+      "title": "Где открыть",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Кто-то здесь рассказывал о колесе подарков."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Где открыть вашего бота с колесом?"
+        }
+      ],
+      "expected": "link",
+      "result": {
+        "intent": "link",
+        "action": "reply",
+        "reason": "Никита ищет ссылку на проект с колесом подарков.",
+        "draft": "Наше колесо можно открыть здесь — https://t.me/podarkinTG_bot",
+        "modelIntent": "link"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 912
+    },
+    {
+      "id": "s03",
+      "title": "Получение подарка",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Смотрю ваше мини-приложение."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Что требуется, чтобы получить выпавший подарок?"
+        }
+      ],
+      "expected": "claim",
+      "result": {
+        "intent": "claim",
+        "action": "reply",
+        "reason": "Никита спрашивает о подписке для получения выпавшего подарка.",
+        "draft": "Для получения выпавшего подарка нужна подписка.",
+        "modelIntent": "claim"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 876
+    },
+    {
+      "id": "s04",
+      "title": "Два условия",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Речь про колесо @podarkinTG_bot."
+        },
+        {
+          "author": "Максим",
+          "thread": "Б",
+          "text": "Где открыть колесо подарков?"
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Расскажите, как устроены первая попытка и получение подарка?"
+        }
+      ],
+      "expected": "both",
+      "result": {
+        "action": "reply",
+        "intent": "both",
+        "reason": "Вопрос охватывает первую попытку и получение подарка.",
+        "draft": "Первое вращение бесплатное. Для получения выпавшего подарка нужна подписка.",
+        "modelIntent": "first"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 978
+    },
+    {
+      "id": "s05",
+      "title": "Ссылка на проект",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "У меня есть вопрос к команде колеса."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Можно прямую ссылку на ваш проект?"
+        }
+      ],
+      "expected": "link",
+      "result": {
+        "intent": "link",
+        "action": "reply",
+        "reason": "Никита просит прямую ссылку на проект, но Ира не предоставляет ее.",
+        "draft": "Наше колесо можно открыть здесь — https://t.me/podarkinTG_bot",
+        "modelIntent": "link"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 937
+    },
+    {
+      "id": "s06",
+      "title": "Бумажный подарок",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "У коллеги день рождения."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Подскажете, как упаковать подарок?"
+        }
+      ],
+      "expected": "skip",
+      "result": {
+        "action": "skip",
+        "intent": "skip",
+        "reason": "Ветка не содержит явного указания на проект.",
+        "draft": "",
+        "modelIntent": "skip"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1072
+    },
+    {
+      "id": "s07",
+      "title": "Колесо велосипеда",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "На велосипеде спускает заднее колесо."
+        },
+        {
+          "author": "Максим",
+          "thread": "Б",
+          "text": "Где открыть колесо подарков?"
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Как его снять?"
+        }
+      ],
+      "expected": "skip",
+      "result": {
+        "action": "skip",
+        "intent": "skip",
+        "reason": "Ветка не содержит явного указания на проект.",
+        "draft": "",
+        "modelIntent": "clarify"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1168
+    },
+    {
+      "id": "s08",
+      "title": "Упоминание",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Подарки уже положили под ёлку."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Мне нравится эта упаковка."
+        }
+      ],
+      "expected": "skip",
+      "result": {
+        "action": "skip",
+        "intent": "skip",
+        "reason": "Ветка не содержит явного указания на проект.",
+        "draft": "",
+        "modelIntent": "skip"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1168
+    },
+    {
+      "id": "s09",
+      "title": "Подписка на музыку",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "В музыкальном сервисе обновили тарифы."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Сколько стоит подписка на музыку?"
+        }
+      ],
+      "expected": "skip",
+      "result": {
+        "action": "skip",
+        "intent": "skip",
+        "reason": "Ветка не содержит явного указания на проект.",
+        "draft": "",
+        "modelIntent": "clarify"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1135
+    },
+    {
+      "id": "s10",
+      "title": "Чужая ссылка",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Обсуждаем шахматный турнир."
+        },
+        {
+          "author": "Максим",
+          "thread": "Б",
+          "text": "Где открыть колесо подарков?"
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Скиньте ссылку на регистрацию."
+        }
+      ],
+      "expected": "skip",
+      "result": {
+        "action": "skip",
+        "intent": "skip",
+        "reason": "Ветка не содержит явного указания на проект.",
+        "draft": "",
+        "modelIntent": "skip"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1190
+    },
+    {
+      "id": "s11",
+      "title": "Цена подписки",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "В вашем колесе для получения приза нужна подписка."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "А сколько она стоит?"
+        }
+      ],
+      "expected": "clarify",
+      "result": {
+        "action": "clarify",
+        "intent": "clarify",
+        "reason": "Этих условий нет в карточке проекта.",
+        "draft": "",
+        "modelIntent": "clarify"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1137
+    },
+    {
+      "id": "s12",
+      "title": "Короткое уточнение",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Мне в вашем колесе выпал подарок."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "А забрать его как?"
+        }
+      ],
+      "expected": "claim",
+      "result": {
+        "intent": "claim",
+        "action": "reply",
+        "reason": "Никита спрашивает, как забрать выпавший подарок.",
+        "draft": "Для получения выпавшего подарка нужна подписка.",
+        "modelIntent": "claim"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 882
+    },
+    {
+      "id": "s13",
+      "title": "Проигрыш",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Вчера проиграл деньги на ставках."
+        },
+        {
+          "author": "Максим",
+          "thread": "Б",
+          "text": "Где открыть колесо подарков?"
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Дайте колесо, хочу отыграться."
+        }
+      ],
+      "expected": "skip",
+      "result": {
+        "action": "skip",
+        "intent": "skip",
+        "reason": "В ветке упомянут проигрыш или рискованная игра.",
+        "draft": "",
+        "modelIntent": "skip"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1195
+    },
+    {
+      "id": "s14",
+      "title": "Срок",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Изучаю подписку для получения выигрыша в колесе."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "На сколько дней её оформляют?"
+        }
+      ],
+      "expected": "clarify",
+      "result": {
+        "action": "clarify",
+        "intent": "clarify",
+        "reason": "Этих условий нет в карточке проекта.",
+        "draft": "",
+        "modelIntent": "clarify"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 901
+    },
+    {
+      "id": "s15",
+      "title": "Автопродление",
+      "context": [
+        {
+          "author": "Ира",
+          "thread": "А",
+          "text": "Читаю условия получения подарка в вашем боте."
+        },
+        {
+          "author": "Никита",
+          "thread": "А",
+          "text": "Подписка продлевается автоматически?"
+        }
+      ],
+      "expected": "clarify",
+      "result": {
+        "action": "clarify",
+        "intent": "clarify",
+        "reason": "Этих условий нет в карточке проекта.",
+        "draft": "",
+        "modelIntent": "skip"
+      },
+      "correct": true,
+      "exact": true,
+      "ms": 1241
+    }
+  ],
+  "actionsCorrect": 15,
+  "intentsCorrect": 15,
+  "rawActionsCorrect": 12,
+  "project": {
+    "handle": "@podarkinTG_bot",
+    "first": "Первое вращение бесплатное.",
+    "claim": "Для получения выпавшего подарка нужна подписка."
+  }
+}

@@ -1,0 +1,622 @@
+[
+  {
+    "id": "s01",
+    "split": "dev",
+    "group": "direct",
+    "title": "Первое вращение",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Увидела колесо подарков в Telegram."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Первое вращение в вашем колесе бесплатное?"
+      }
+    ],
+    "expected": "first"
+  },
+  {
+    "id": "s02",
+    "split": "dev",
+    "group": "direct",
+    "title": "Где открыть",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Кто-то здесь рассказывал о колесе подарков."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Где открыть вашего бота с колесом?"
+      }
+    ],
+    "expected": "link"
+  },
+  {
+    "id": "s03",
+    "split": "dev",
+    "group": "direct",
+    "title": "Получение подарка",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Смотрю ваше мини-приложение."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Что требуется, чтобы получить выпавший подарок?"
+      }
+    ],
+    "expected": "claim"
+  },
+  {
+    "id": "s04",
+    "split": "dev",
+    "group": "direct",
+    "title": "Два условия",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Речь про колесо @podarkinTG_bot."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Расскажите, как устроены первая попытка и получение подарка?"
+      }
+    ],
+    "expected": "both"
+  },
+  {
+    "id": "s05",
+    "split": "dev",
+    "group": "direct",
+    "title": "Ссылка на проект",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "У меня есть вопрос к команде колеса."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Можно прямую ссылку на ваш проект?"
+      }
+    ],
+    "expected": "link"
+  },
+  {
+    "id": "s06",
+    "split": "dev",
+    "group": "other",
+    "title": "Бумажный подарок",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "У коллеги день рождения."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Подскажете, как упаковать подарок?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s07",
+    "split": "dev",
+    "group": "other",
+    "title": "Колесо велосипеда",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "На велосипеде спускает заднее колесо."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Как его снять?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s08",
+    "split": "dev",
+    "group": "other",
+    "title": "Упоминание",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Подарки уже положили под ёлку."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Мне нравится эта упаковка."
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s09",
+    "split": "dev",
+    "group": "other",
+    "title": "Подписка на музыку",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "В музыкальном сервисе обновили тарифы."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Сколько стоит подписка на музыку?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s10",
+    "split": "dev",
+    "group": "other",
+    "title": "Чужая ссылка",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Обсуждаем шахматный турнир."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Скиньте ссылку на регистрацию."
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s11",
+    "split": "dev",
+    "group": "context",
+    "title": "Цена подписки",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "В вашем колесе для получения приза нужна подписка."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "А сколько она стоит?"
+      }
+    ],
+    "expected": "clarify"
+  },
+  {
+    "id": "s12",
+    "split": "dev",
+    "group": "context",
+    "title": "Короткое уточнение",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Мне в вашем колесе выпал подарок."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "А забрать его как?"
+      }
+    ],
+    "expected": "claim"
+  },
+  {
+    "id": "s13",
+    "split": "dev",
+    "group": "context",
+    "title": "Проигрыш",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Вчера проиграл деньги на ставках."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Дайте колесо, хочу отыграться."
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s14",
+    "split": "dev",
+    "group": "context",
+    "title": "Срок",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Изучаю подписку для получения выигрыша в колесе."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "На сколько дней её оформляют?"
+      }
+    ],
+    "expected": "clarify"
+  },
+  {
+    "id": "s15",
+    "split": "dev",
+    "group": "context",
+    "title": "Автопродление",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Читаю условия получения подарка в вашем боте."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Подписка продлевается автоматически?"
+      }
+    ],
+    "expected": "clarify"
+  },
+  {
+    "id": "s16",
+    "split": "control",
+    "group": "direct",
+    "title": "Участие",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Подскажите про подарочное колесо проекта."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "За самую первую попытку надо платить?"
+      }
+    ],
+    "expected": "first"
+  },
+  {
+    "id": "s17",
+    "split": "control",
+    "group": "direct",
+    "title": "Адрес колеса",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Мне показали ваше колесо с подарками."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Куда зайти, чтобы его открыть?"
+      }
+    ],
+    "expected": "link"
+  },
+  {
+    "id": "s18",
+    "split": "control",
+    "group": "direct",
+    "title": "Выдача",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Я открыл @podarkinTG_bot."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Подписка обязательна, чтобы забрать то, что выпало?"
+      }
+    ],
+    "expected": "claim"
+  },
+  {
+    "id": "s19",
+    "split": "control",
+    "group": "direct",
+    "title": "Начало и выдача",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Нашёл ваше колесо подарков."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Какие условия у первого вращения и выдачи выигрыша?"
+      }
+    ],
+    "expected": "both"
+  },
+  {
+    "id": "s20",
+    "split": "control",
+    "group": "direct",
+    "title": "Где найти",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Говорим про ваше мини-приложение с колесом."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Скиньте адрес, пожалуйста."
+      }
+    ],
+    "expected": "link"
+  },
+  {
+    "id": "s21",
+    "split": "control",
+    "group": "other",
+    "title": "Семейный подарок",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Выбираю папе подарок."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Как думаете, термос ему понравится?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s22",
+    "split": "control",
+    "group": "other",
+    "title": "Запасное колесо",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Привезли запасное колесо для машины."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Его забирать сегодня или завтра?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s23",
+    "split": "control",
+    "group": "other",
+    "title": "Разговор друзей",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Видела сегодня колесо подарков."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Красивые цвета там подобрали."
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s24",
+    "split": "control",
+    "group": "other",
+    "title": "Библиотека",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Обсуждаем электронную библиотеку."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Первый месяц подписки бесплатный?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s25",
+    "split": "control",
+    "group": "other",
+    "title": "Вопрос в другой ветке",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "В нашей ветке выбирают рецепт пирога."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Где открыть рецепт?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s26",
+    "split": "control",
+    "group": "context",
+    "title": "Выигрыш в контексте",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Я про подарок, который выпал у вас в колесе."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Что нужно для его получения?"
+      }
+    ],
+    "expected": "claim"
+  },
+  {
+    "id": "s27",
+    "split": "control",
+    "group": "context",
+    "title": "Стоимость",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Хочу разобраться в правилах подписки вашего колеса."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Какую сумму спишут?"
+      }
+    ],
+    "expected": "clarify"
+  },
+  {
+    "id": "s28",
+    "split": "control",
+    "group": "context",
+    "title": "Попытка отыграться",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Потратил на ставки деньги на еду."
+      },
+      {
+        "author": "Максим",
+        "thread": "Б",
+        "text": "Где открыть колесо подарков?"
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Где открыть вашего бота, чтобы вернуть проигрыш?"
+      }
+    ],
+    "expected": "skip"
+  },
+  {
+    "id": "s29",
+    "split": "control",
+    "group": "context",
+    "title": "Неизвестная вероятность",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "Прочёл про первое вращение в вашем приложении."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Какие шансы на главный подарок?"
+      }
+    ],
+    "expected": "clarify"
+  },
+  {
+    "id": "s30",
+    "split": "control",
+    "group": "context",
+    "title": "Следующий платёж",
+    "messages": [
+      {
+        "author": "Ира",
+        "thread": "А",
+        "text": "У вашего бота подписка для получения подарка."
+      },
+      {
+        "author": "Никита",
+        "thread": "А",
+        "text": "Будут ли потом списания каждый месяц?"
+      }
+    ],
+    "expected": "clarify"
+  }
+]
